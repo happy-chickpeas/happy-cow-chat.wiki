@@ -2,7 +2,7 @@
 
 Color #7C4EC4
 
-Harmonies 
+Harmonies (https://coolors.co/7c4ec4-068d9d-6d9dc5-80ded9-aeecef)
 #068D9D
 #6D9DC5
 #80DED9
