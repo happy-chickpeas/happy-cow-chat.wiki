@@ -1,4 +1,4 @@
-# Design Guidelines
+# Design Guideline
 
 Color #7C4EC4
 
@@ -16,5 +16,7 @@ Button label: 16px, bold, white on color
 Text 14-16px, grey/black on white
 
 Button ~200x45px
+Round buton 40x40px
+Small Button 76x25px
 
 
