@@ -8,6 +8,12 @@ Harmonies (https://coolors.co/7c4ec4-068d9d-6d9dc5-80ded9-aeecef)
 #80DED9
 #AEECEF
 
+Alternatives:
+https://coolors.co/7c4ec4-5603ad-b3e9c7-c2f8cb-f0fff1
+https://coolors.co/7c4ec4-a2faa3-92c9b1-5d5179-571f4e
+https://coolors.co/7c4ec4-b3e8a2-717c89-8aa2a9-90baad
+
+
 Font - Nunito, Verdana, Sans Serif
 
 Header Title 36px, bold, white on color
