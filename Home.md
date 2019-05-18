@@ -7,6 +7,7 @@ Harmonies (https://coolors.co/7c4ec4-068d9d-6d9dc5-80ded9-aeecef)
 #6D9DC5
 #80DED9
 #AEECEF
+#C9B7E6
 
 Alternatives:
 https://coolors.co/7c4ec4-5603ad-b3e9c7-c2f8cb-f0fff1
